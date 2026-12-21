@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-10-11",
+  "atualizado": "2026-12-21",
   "eventos": [
     {
       "data": "2025-01-18",
@@ -418,7 +418,7 @@
     {
       "data": "2026-10-07",
       "titulo": "Credores aprovam a venda do Estádio do Bessa por 33 milhões à família Maurício",
-      "descricao": "Na mesma assembleia de credores do Clube, é aprovada a proposta de compra do Estádio do Bessa e do complexo desportivo por 33 milhões de euros, apresentada pelo grupo Confrasilvas, liderado por Jorge Silva Maurício (a chamada 'família Maurício'), através da empresa Frozenspark e da leiloeira Leilosoc. O valor supera o mínimo exigido pelos credores, de 32,9 milhões. No leilão anterior, a melhor das doze licitações ficara em 25,7 milhões, abaixo do mínimo então fixado. Fontes: O Jogo, A Bola, Jornal de Notícias, Record, 7 de Outubro de 2026.",
+      "descricao": "Na mesma assembleia de credores do Clube, é aprovada a proposta de compra do Estádio do Bessa e do complexo desportivo por 33 milhões de euros, apresentada pelo grupo Confrasilvas, liderado por Jorge Silva Maurício (a chamada 'família Maurício'), através da empresa Frozenpark e da leiloeira Leilosoc. O valor supera o mínimo exigido pelos credores, de 32,9 milhões. No leilão anterior, a melhor das doze licitações ficara em 25,7 milhões, abaixo do mínimo então fixado. Fontes: O Jogo, A Bola, Jornal de Notícias, Record, 7 de Outubro de 2026.",
       "tipo": "estadio"
     },
     {
@@ -429,9 +429,39 @@
     },
     {
       "data": "2026-10-10",
-      "titulo": "Panteras Negras denunciam o registo da marca do Clube numa sociedade privada",
-      "descricao": "A Associação Panteras Negras torna pública a denúncia de que a marca «Boavista Futebol Clube» está registada no INPI em nome da Boavista Global, Lda, sociedade dos dois dirigentes, e dirige uma exposição à Administradora de Insolvência, pedindo providências cautelares, oposição no INPI, a junção da denúncia ao processo e participação ao Ministério Público. Qualifica o registo como apropriação. À data, sem reacção pública dos visados. Fontes: comunicado da Associação Panteras Negras; Record; O Jogo. Ver <a href=\"marca-boavista.html\">a marca, explicada</a>.",
+      "titulo": "Panteras Negras denunciam pedido de registo da marca do Clube por uma sociedade privada",
+      "descricao": "A Associação Panteras Negras torna pública a denúncia de que o registo da marca «Boavista Futebol Clube» foi pedido ao INPI pela Boavista Global, Lda, sociedade dos dois dirigentes, e dirige uma exposição à Administradora de Insolvência, pedindo providências cautelares, oposição no INPI, a junção da denúncia ao processo e participação ao Ministério Público. Qualifica o acto como apropriação. À data, sem reacção pública dos visados. Fontes: comunicado da Associação Panteras Negras; Record; O Jogo. Ver <a href=\"marca-boavista.html\">a marca, explicada</a>.",
       "tipo": "governanca"
+    },
+    {
+      "data": "2026-10-16",
+      "tipo": "governanca",
+      "titulo": "Administradora de Insolvência acusa a Direcção de desviar responsabilidades",
+      "descricao": "A Administradora de Insolvência, Clarisse Barros, responde às declarações do presidente Rui Garrido Pereira e diz não ser aceitável que se procure desviar para a gestão judicial uma responsabilidade que pertence à Direcção. Afirma que o encerramento do Clube fora adiado para 31 de Outubro a pedido do próprio Clube, prazo que a Direcção teria omitido nas intervenções públicas. Sobre o pedido de registo da marca, classifica o procedimento como 'no mínimo reprovável' e diz estar a avaliar se constitui uma tentativa de empobrecimento da massa insolvente. Fonte: Lusa, 16 de Outubro de 2026. Ver <a href=\"marca-boavista.html\">a marca, explicada</a>."
+    },
+    {
+      "data": "2026-10-16",
+      "tipo": "financas",
+      "titulo": "JTA apresenta proposta não vinculativa para comprar créditos do Clube",
+      "descricao": "A JTA International Investment Holding apresenta uma proposta inicial, não vinculativa, para adquirir os créditos dos principais credores do Clube e assumir a sua posição no processo. Segundo a notícia, não pretende nesta fase comprar o Estádio do Bessa e não assumiu qualquer compromisso de aquisição ou investimento. Fonte: SOL, 16 de Outubro de 2026."
+    },
+    {
+      "data": "2026-10-27",
+      "tipo": "governanca",
+      "titulo": "Tribunal suspende por 30 dias o encerramento do Clube",
+      "descricao": "O Juízo de Comércio de Vila Nova de Gaia suspende por 30 dias o encerramento da actividade, previsto para 31 de Outubro. O pedido é do Clube e de quatro credores: Frozenpark, Merecida Narrativa, Ágora e Empresa de Águas e Energia do Município do Porto. A suspensão depende do depósito das despesas até 8 de Novembro e do comprovativo até dia 10. A mesma notícia refere que a Associação Panteras Negras pediu uma Assembleia Geral urgente, com a destituição dos órgãos sociais na ordem de trabalhos. Fontes: Record, Lusa, 27 de Outubro de 2026."
+    },
+    {
+      "data": "2026-11-12",
+      "tipo": "estadio",
+      "titulo": "Escritura assinada: o Bessa passa para a Frozenpark por 33 milhões",
+      "descricao": "É assinada a escritura de venda do Estádio do Bessa e do complexo desportivo, por 33 milhões de euros, à Frozenpark, sociedade imobiliária do grupo Confrasilvas, liderado por Jorge Silva Maurício. A venda fora aprovada pelos credores a 7 de Outubro. Segundo um comunicado dos advogados do comprador, a Frozenpark adquiriu também o crédito da Sacyr Somague, por 54 milhões de euros, e detém cerca de 70% dos créditos do Clube; o comprador diz-se disponível para 'ajudar e salvar o Boavista'. Fontes: A Bola, Viva! Porto, Lusa, 12 e 13 de Novembro de 2026."
+    },
+    {
+      "data": "2026-12-11",
+      "tipo": "governanca",
+      "titulo": "Tribunal prolonga a suspensão do encerramento até 28 de Fevereiro de 2027",
+      "descricao": "O juiz Paulo Mota, do Juízo de Comércio de Vila Nova de Gaia, aceita o requerimento apresentado a 19 de Novembro pelo Clube e pelos mesmos quatro credores, sem oposição de nenhum credor. As despesas correntes de Dezembro, Janeiro e Fevereiro têm de ser depositadas na conta da massa insolvente até ao dia 8 de cada mês, com comprovativo até ao dia 10. Se falhar um depósito, a autorização cessa automaticamente e a Administradora de Insolvência pode encerrar a actividade sem nova ordem judicial. Os requerentes invocam o interesse público e negociações em curso, mas reconhecem que ainda não há acordo de recuperação 'na plenitude'. Fontes: TSF, Notícias ao Minuto, Lusa, 14 de Dezembro de 2026."
     }
   ]
 }
